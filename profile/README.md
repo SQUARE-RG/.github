@@ -15,6 +15,7 @@
 
 ## 🙋‍♀️Repositories:
 ### LLM: 
+- **[ChainVul](https://github.com/SQUARE-RG/ChainVul)**: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment (ICSE'27)
 - **[AutoChecker](https://github.com/SQUARE-RG/AutoChecker)**: An LLM-based Approach to Automatically Generate Static Code Checkers with Given Programming Rules (ICSE'26)
 - **[SynTeR](https://github.com/SQUARE-RG/SynTeR)**: An LLM-based Approach to Repair Obsolete Test Cases caused by Syntactic BCs (ISSRE'25)
 
